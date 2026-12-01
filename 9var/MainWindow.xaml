@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:_9var"
         xmlns:vm="clr-namespace:_9var.ViewModels"
         mc:Ignorable="d"
-        Title="MainWindow" Height="300" Width="400">
+        Title="MainWindow" SizeToContent="Height" Width="400">
     <Window.DataContext>
         <vm:MainWindowViewModel />
     </Window.DataContext>
@@ -22,5 +22,13 @@
                    Text="{Binding TotalText}" />
         <TextBlock Foreground="Red"
                    HorizontalAlignment="Center" Margin="5" Text="{Binding ErrorText}"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Command="{Binding CalculateCommand}" Content="Рассчитать"
+            Width="105" Margin="3" />
+            <Button Command="{Binding ResetCommand}" Content="Сбросить"
+            Width="105" Margin="3" />
+            <Button Command="{Binding CopyCommand}" Content="Копировать"
+            Width="105" Margin="3" />
+        </StackPanel>
     </StackPanel>
 </Window>
